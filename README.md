@@ -2,14 +2,15 @@
 
 <img src="docs/images/pharmacy-pos-software-billing-cart-dark.webp" alt="Pharmacy POS software: billing counter with a live cart" width="900">
 
-# Pharmacy POS Software for Bangladesh
+# SoftHubd Pharmacy POS
 
 ### Fast medicine billing · 80 mm thermal receipt with barcode · Split payment · Pay later · Offline<br>ফার্মেসি POS সফটওয়্যার: দ্রুত বিল, ৮০ মিমি রসিদ, বাকি, অফলাইন
 
-**Part of [PharmaSoftBD](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD), the complete pharmacy management software.**
+**Part of [SoftHubd Pharmacy](https://pharmacy.softhubd.com/), the complete pharmacy management software.**
 
-[**⬇ Download for Windows**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) ·
-[**🌐 Product website**](https://designportbd.github.io/Pharmacy-Management-Software-by-PharmaSoftBD/) ·
+[**⬇ Download for Windows**](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest) ·
+[**🌐 Website**](https://pharmacy.softhubd.com/) ·
+[**📄 Proposal**](https://pharmacy.softhubd.com/proposal.html) ·
 [**📖 User guide**](https://pharmacy.softhubd.com/guide) ·
 [**💬 WhatsApp**](https://wa.me/8801756443969)
 
@@ -19,9 +20,9 @@
 
 ## What is this?
 
-**PharmaSoftBD POS is a pharmacy point of sale (POS) system for medicine shops, drug stores and hospital pharmacies.** It is the billing counter of the PharmaSoftBD pharmacy management software: you search a medicine, add it, take the payment and print the receipt, and the **stock, expiry and accounts update at the same moment**.
+**SoftHubd POS is a pharmacy point of sale (POS) system for medicine shops, drug stores and hospital pharmacies.** It is the billing counter of the SoftHubd pharmacy management software: you search a medicine, add it, take the payment and print the receipt, and the **stock, expiry and accounts update at the same moment**.
 
-> This repository is the public product page of the pharmacy POS. The Windows installers are on the [main Releases page](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest). The source code is private. It is commercial software: a licence is needed to use it in a shop.
+> This repository is the public product page of the pharmacy POS. The Windows installers are on the [main Releases page](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest). The source code is private. It is commercial software: a licence is needed to use it in a shop.
 
 ## The counter in seconds
 
@@ -96,7 +97,7 @@ Pick *1+0+1*, *after meal*, *5 days* and the instruction is printed for the pati
 
 ## Part of a complete pharmacy management system
 
-The POS is one piece. The same program also gives you medicine inventory with expiry control, purchasing, accounts, 28 reports, hospital pharmacy mode and encrypted backup. See the full product: **[Pharmacy Management Software by PharmaSoftBD](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD)**, and its stock side: **[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/Medicine-Inventory-Expiry-Management-Software)**.
+The POS is one piece. The same program also gives you medicine inventory with expiry control, purchasing, accounts, 28 reports, hospital pharmacy mode and encrypted backup. See the full product: **[Pharmacy Management Software by SoftHubd](https://github.com/DesignPortBD/SoftHubd-Pharmacy)**, and its stock side: **[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/SoftHubd-Pharmacy-Inventory)**.
 
 ## FAQ
 
@@ -108,7 +109,7 @@ The POS is one piece. The same program also gives you medicine inventory with ex
 
 **Can I put the customer's due on the bill?** Yes. Choose *pay later* and the rest becomes the customer's due. Collect it later from the Customers page.
 
-**Is it made for Bangladesh?** Yes: Bangla and English, ৳ taka, bKash and bank wallets, Dhaka time and the drug licence on the receipt.
+**Does it work in Bangladesh?** Yes. Bangladesh is one market: Bangla and English, ৳ taka, bKash and bank wallets, Dhaka time and a drug licence line on the receipt. Pharmacies in other countries use the same POS.
 
 **How do I get a demo and the price?** Message us on WhatsApp. The price depends on the size of your pharmacy.
 
@@ -126,14 +127,14 @@ The POS is one piece. The same program also gives you medicine inventory with ex
 
 ## বাংলায় সংক্ষেপে
 
-**PharmaSoftBD POS হলো ওষুধের দোকান, ড্রাগ স্টোর ও হাসপাতাল ফার্মেসির জন্য ফার্মেসি পিওএস (POS) সফটওয়্যার।** ব্র্যান্ড, জেনেরিক বা বারকোড দিয়ে ওষুধ খুঁজুন, কার্টে যোগ করুন, নগদ/বিকাশ/ব্যাংক বা ভাগ করে পেমেন্ট নিন, বাকি রাখুন, আর **৮০ মিমি থার্মাল রসিদ** ছাপুন। প্রতিটি বিক্রির সাথে সাথে স্টক, মেয়াদ ও হিসাব নিজে থেকে ঠিক হয়ে যায়।
+**SoftHubd POS হলো ওষুধের দোকান, ড্রাগ স্টোর ও হাসপাতাল ফার্মেসির জন্য ফার্মেসি পিওএস (POS) সফটওয়্যার।** ব্র্যান্ড, জেনেরিক বা বারকোড দিয়ে ওষুধ খুঁজুন, কার্টে যোগ করুন, নগদ/বিকাশ/ব্যাংক বা ভাগ করে পেমেন্ট নিন, বাকি রাখুন, আর **৮০ মিমি থার্মাল রসিদ** ছাপুন। প্রতিটি বিক্রির সাথে সাথে স্টক, মেয়াদ ও হিসাব নিজে থেকে ঠিক হয়ে যায়।
 
 - রসিদে বারকোড, ড্রাগ লাইসেন্স, ঢাকার সময়, বিলারের নাম এবং “সুস্থ থাকুন, ধন্যবাদ !”
 - ডোজ বিল্ডার: বাংলা বা ইংরেজিতে ডোজ ছাপুন
 - আগে মেয়াদ শেষ হওয়া ব্যাচ আগে বিক্রি (FEFO); মেয়াদোত্তীর্ণ ব্যাচ বিক্রি বন্ধ; বাতিল ও বড় ছাড়ে অনুমোদন PIN
 - ইন্টারনেট না থাকলেও বিক্রি চলে; ফোন, ট্যাবলেট ও পিসিতে চলে
 
-ডাউনলোড: [Releases](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) · মূল্য ও ডেমোর জন্য WhatsApp: [০১৭৫৬-৪৪৩৯৬৯](https://wa.me/8801756443969) · ইমেইল: softhubd.info@gmail.com
+ডাউনলোড: [Releases](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest) · মূল্য ও ডেমোর জন্য WhatsApp: [০১৭৫৬-৪৪৩৯৬৯](https://wa.me/8801756443969) · ইমেইল: softhubd.info@gmail.com
 
 ---
 
@@ -141,6 +142,6 @@ The POS is one piece. The same program also gives you medicine inventory with ex
 
 **Pharmacy POS software** · Pharmacy billing software · Medicine shop software · Drug store POS · Pharmacy receipt printing · Pharmacy management software · Bangladesh<br>
 ফার্মেসি POS সফটওয়্যার · ওষুধের দোকানের বিলিং সফটওয়্যার · ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার · বাংলাদেশ<br><br>
-© PharmaSoftBD. All rights reserved. · Developed by Sudiptta Apu
+© SoftHubd. All rights reserved. · Developed by Sudiptta Apu
 
 </div>
