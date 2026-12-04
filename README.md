@@ -2,13 +2,13 @@
 
 <img src="docs/images/pharmacy-pos-software-billing-cart-dark.webp" alt="Pharmacy POS software: billing counter with a live cart" width="900">
 
-# SoftHubd Pharmacy POS
+# Pharmacy POS Software
 
-### Fast medicine billing · 80 mm thermal receipt with barcode · Split payment · Pay later · Offline<br>ফার্মেসি POS সফটওয়্যার: দ্রুত বিল, ৮০ মিমি রসিদ, বাকি, অফলাইন
+### SoftHubd Pharmacy · Fast medicine billing · 80 mm thermal receipt with barcode · Split payment · Pay later · Offline<br>ফার্মেসি POS সফটওয়্যার: দ্রুত বিল, ৮০ মিমি রসিদ, বাকি, অফলাইন
 
 **Part of [SoftHubd Pharmacy](https://pharmacy.softhubd.com/), the complete pharmacy management software.**
 
-[**⬇ Download for Windows**](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest) ·
+[**⬇ Download for Windows**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest) ·
 [**🌐 Website**](https://pharmacy.softhubd.com/) ·
 [**📄 Proposal**](https://pharmacy.softhubd.com/proposal.html) ·
 [**📖 User guide**](https://pharmacy.softhubd.com/guide) ·
@@ -22,7 +22,7 @@
 
 **SoftHubd POS is a pharmacy point of sale (POS) system for medicine shops, drug stores and hospital pharmacies.** It is the billing counter of the SoftHubd pharmacy management software: you search a medicine, add it, take the payment and print the receipt, and the **stock, expiry and accounts update at the same moment**.
 
-> This repository is the public product page of the pharmacy POS. The Windows installers are on the [main Releases page](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest). The source code is private. It is commercial software: a licence is needed to use it in a shop.
+> This repository is the public product page of the pharmacy POS. The Windows installers are on the [main Releases page](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest). The source code is private. It is commercial software: a licence is needed to use it in a shop.
 
 ## The counter in seconds
 
@@ -97,7 +97,7 @@ Pick *1+0+1*, *after meal*, *5 days* and the instruction is printed for the pati
 
 ## Part of a complete pharmacy management system
 
-The POS is one piece. The same program also gives you medicine inventory with expiry control, purchasing, accounts, 28 reports, hospital pharmacy mode and encrypted backup. See the full product: **[Pharmacy Management Software by SoftHubd](https://github.com/DesignPortBD/SoftHubd-Pharmacy)**, and its stock side: **[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/SoftHubd-Pharmacy-Inventory)**.
+The POS is one piece. The same program also gives you medicine inventory with expiry control, purchasing, accounts, 28 reports, hospital pharmacy mode and encrypted backup. See the full product: **[Pharmacy Management Software by SoftHubd](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd)**, and its stock side: **[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/Medicine-Inventory-Expiry-Management-Software-by-SoftHubd)**.
 
 ## FAQ
 
@@ -134,7 +134,7 @@ The POS is one piece. The same program also gives you medicine inventory with ex
 - আগে মেয়াদ শেষ হওয়া ব্যাচ আগে বিক্রি (FEFO); মেয়াদোত্তীর্ণ ব্যাচ বিক্রি বন্ধ; বাতিল ও বড় ছাড়ে অনুমোদন PIN
 - ইন্টারনেট না থাকলেও বিক্রি চলে; ফোন, ট্যাবলেট ও পিসিতে চলে
 
-ডাউনলোড: [Releases](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest) · মূল্য ও ডেমোর জন্য WhatsApp: [০১৭৫৬-৪৪৩৯৬৯](https://wa.me/8801756443969) · ইমেইল: softhubd.info@gmail.com
+ডাউনলোড: [Releases](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest) · মূল্য ও ডেমোর জন্য WhatsApp: [০১৭৫৬-৪৪৩৯৬৯](https://wa.me/8801756443969) · ইমেইল: softhubd.info@gmail.com
 
 ---
 
